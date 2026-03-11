@@ -200,7 +200,7 @@ app.listen(PORT, () => {
     'WHATSAPP_TOKEN',
     'WHATSAPP_PHONE_NUMBER_ID',
     'WEBHOOK_VERIFY_TOKEN',
-    'OPENAI_API_KEY',
+    'GEMINI_API_KEY',
     'BANCO_CLABE',
     'GESTOR_DURAN_PHONE',
   ];
